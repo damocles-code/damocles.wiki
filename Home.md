@@ -6,10 +6,12 @@ Damocles is a 3D Monte Carlo line transfer code designed to model the effects of
 
 ### Installation
 
-To install Damocles, download the repository from the master branch [here](https://github.com/damocles-code/damocles/archive/master.zip).
-
-cd into the expanded direcotry and type:
+Install Damocles by typing:
 
 ``` bash
 make install
 ```
+### Set-up
+
+
+
