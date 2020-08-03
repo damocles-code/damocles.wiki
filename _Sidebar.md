@@ -1,5 +1,6 @@
 * [Home](https://github.com/damocles-code/damocles/wiki/Home)
 * [About](https://github.com/damocles-code/damocles/wiki/About)
+* [Installation](https://github.com/damocles-code/damocles/wiki/Installation)
 * [Running Damocles](https://github.com/damocles-code/damocles/wiki/Running-Damocles)
     * [Input Files](https://github.com/damocles-code/damocles/wiki/Input-files)
     * [Input variables](https://github.com/damocles-code/damocles/wiki/Input-variables)
