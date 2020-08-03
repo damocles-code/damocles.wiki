@@ -20,7 +20,7 @@ To install Damocles:
     ``` bash
     make install
     ```
-This will create an executable called ```damocles``` saved in the /usr/bin directory (Linux) or the /usr/local/bin directory (MacOS).
+This will create an executable called ```damocles``` saved in the /usr/bin directory (Linux) or the /usr/local/bin directory (MacOS). A directory called ```dustData``` will also be created in the same location which contains optical constants (n and k values) for a range of commonly used dust species including glassy, crystalline and dirty silicates and carbonaceous species. Further details are given [here](https://github.com/damocles-code/damocles/wiki/Input-files).
 
 
 
