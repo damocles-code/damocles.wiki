@@ -10,19 +10,19 @@ line.in      dust_grid.in    e_scat.in      exclude.in
 Descriptions of the purpose of each file are given below. Details of all variable parameters and where they can be specified are described [here](https://github.com/damocles-code/damocles/wiki/Input-variables). 
 
 
-### input.in 
+#### input.in 
 
 This file controls all of the fundamental properties of the model including whether the line to be modelled is a doublet, what physics to turn on/off, the number of packets to run, the resolution of the grid, the names of the other input files, the number of threads to run on etc. 
 
 
-### dust.in
+#### dust.in
 
 This file controls all properties of the dust distribution such as the velocity of the dust, the inner and outer radius of the dust, the dust mass and any clumping parameters. It does not control the dust species/composition or the grain radius distribution.
 
 If dust and gas are coupled, parameters specified in this file will take precedence over equivalent parameters in the ```gas.in``` file.
 
 
-### species.in
+#### species.in
 
 This file allows the user to specify the composition of the dust. It is laid out as:
 
@@ -36,13 +36,13 @@ id      filename                                weight  amin    amax    power   
 The first line is a number specifying the number of species to include. Each species should be added as a new line with the path to the optical constants given in the second column. Weights must add to 1 and ```amin```, ```amax``` and ```power``` define the power-law grain radius distribution with ```amin``` and ```amax``` specified in microns. The number of divisions controls how many unique grain radii will be sampled from the power-law distribution. 
 
 
-### gas.in       
+#### gas.in       
 This file controls all properties of the gas distribution such as the wavelength(s) of the line or doublet to be modelled, the velocity of the gas, the inner and outer radius of the gas, and the emissivity as a function of the gas density. 
 
 If dust and gas are coupled, parameters specified in this file will be overwritten by equivalent parameters in the ```dust.in``` file.
 
 
-### line.in      
+#### line.in      
 
 If an observed line is being modelled, then the observed data can be specified in this file. The file should be specified in velocity space such that 0 corresponds to the rest wavelength of the line. The first line should specify the number of lines in the file and the error on the fluxes.
 
@@ -56,7 +56,7 @@ If an observed line is being modelled, then the observed data can be specified i
 Frequently the user will only be interested in the line scaled to arbitrary fluxes. If this is the case, relative fluxes may be used.
 
 
-### dust_grid.in
+#### dust_grid.in
 
 If an arbitrary dust distribution is specified then the ```dust_grid.in``` file specifies the dust density distribution to use. It should be of the form:
 
@@ -77,12 +77,12 @@ The rest of the file lists the divisions in x, y and z respectively with a fourt
 **Note that the relative densities specified in this grid are scaled to actual densities in the code such that the total dust mass is equal to the dust mass parameter specified in the** ```dust.in``` **file.** 
     
 
-### e_scat.in    
+#### e_scat.in    
 
 This file is only used if the electron scattering flag is turned on in the ```input.in``` file. It specifies the electron temperature and H&alpha; luminosity from which the electron density is calculated.
 
 
-### exclude.in   
+#### exclude.in   
 
 This file is used in the calculation of &chi;<sup>2</sup> when observed data is being used. Any regions of the line to exclude from the calculation of &chi;<sup>2</sup> can be specified here (for example if a broad line is contaminated by narrow line emission).
 
