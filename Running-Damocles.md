@@ -1,16 +1,16 @@
 ## Running Damocles
 
-Once installed, the command ```damocles`` will execute from any directory where an ```input``` directory is present and contains the required files. The default list of input files required by Damocles and the variables they contain can be found [here](https://github.com/damocles-code/damocles/wiki/Input-files). An ```output``` directory must also be present.
+Once installed, the command ```damocles``` will execute from any directory where an ```input``` directory is present and contains the required files. The default list of input files required by Damocles and the variables they contain can be found [here](https://github.com/damocles-code/damocles/wiki/Input-files). An ```output``` directory must also be present.
 
 Please **take note** of the key concepts described below. They are common questions and your life will be easier if you note them now!
 
 ### Set-up
 
-Each input file contains a list of variable parameters. All parameters must always have a variable associated with them. In general, these variables are either boolean, floats or integers. Descriptions of each variable are contained within the input files for easy reference. 
+Each input file contains a list of variable parameters. All parameters must always have a variable associated with them. In general, these variables are either boolean, floats or integers. Descriptions of each variable are contained within the input files for easy reference. Further details can be found [here](https://github.com/damocles-code/damocles/wiki/Input-variables).
 
 ### Run
 
-Once all parameters in the input files have been specified (and checked!), then Damocles can be run by typing
+Once all parameters in the input files have been specified (and checked!), then Damocles can be run by typing:
 
 ```
 damocles
