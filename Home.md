@@ -10,6 +10,6 @@ To install Damocles, download the repository from the master branch [here](https
 
 cd into the expanded direcotry and type:
 
-''' bash
+``` bash
 make install
-'''
+```
